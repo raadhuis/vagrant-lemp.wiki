@@ -3,7 +3,7 @@ Wat willen we bereiken?
 * Packages nog installeren:
 ** vim tar zip 
 
-**Public folder voor lokaal gebruik.
+** Public folder voor lokaal gebruik.
 *  Prompt voor installatie.
 **  Wat voor omgeving wil je aan werken?
 *** Nieuw web project
