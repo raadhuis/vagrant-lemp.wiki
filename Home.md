@@ -1,11 +1,11 @@
 Wat willen we bereiken?
-* * sad
+* sad
 * Packages nog installeren:
 ** vim tar zip 
 
-** Public folder voor lokaal gebruik.
-* Prompt voor installatie.
-** Wat voor omgeving wil je aan werken?
+**Public folder voor lokaal gebruik.
+*  Prompt voor installatie.
+**  Wat voor omgeving wil je aan werken?
 *** Nieuw web project
 *** Wat voor webproject?
 **** HTML only website
