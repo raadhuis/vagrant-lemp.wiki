@@ -4,11 +4,11 @@ Wat willen we bereiken?
 * Public folder voor lokaal gebruik.
 * Prompt voor installatie.
 * Wat voor omgeving wil je aan werken?
- * Nieuw web project
-   * Wat voor webproject?
+ * Nieuw
+   * Kies een type omgeving
     * HTML only website
     * MODX website
     * Wordpress website
     * Web Applicatie
- * Bestaande website
+ * Bestaand
    * Voer git repository in (automatische deploy op basis van project?)
